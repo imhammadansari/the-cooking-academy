@@ -38,8 +38,8 @@ export default function Navbar() {
       dropdown: [
         { label: "Signature School of Hospitality Management", href: "/signature-school-of-hospitality-management" },
         { label: "Aroma School of Culinary Arts", href: "/aroma-school-of-culinary-arts" },
-        { label: "KNEAD School of Baking & Pastry Arts", href: "/knead-school-of-baking-pastry-arts" },
-        { label: "School of Business Administration & Entrepreneurship", href: "/school-of-business-administration-entrepreneurship" },
+        // { label: "KNEAD School of Baking & Pastry Arts", href: "/knead-school-of-baking-pastry-arts" },
+        // { label: "School of Business Administration & Entrepreneurship", href: "/school-of-business-administration-entrepreneurship" },
       ],
     },
 
@@ -75,15 +75,15 @@ export default function Navbar() {
       ],
     },
 
-    {
-      title: "News And Events",
-      href: "/news-and-events",
-      dropdown: [
-        { label: "Our Gallery", href: "/news-and-events#gallery" },
-        { label: "Latest Updates", href: "/news-and-events#latest-updates" },
-        { label: "Be a Part of Our Institute", href: "/news-and-events#be-part-of-our-institute" }
-      ],
-    },
+    // {
+    //   title: "News And Events",
+    //   href: "/news-and-events",
+    //   dropdown: [
+    //     { label: "Our Gallery", href: "/news-and-events#gallery" },
+    //     { label: "Latest Updates", href: "/news-and-events#latest-updates" },
+    //     { label: "Be a Part of Our Institute", href: "/news-and-events#be-part-of-our-institute" }
+    //   ],
+    // },
   ];
 
   const [anchorEl, setAnchorEl] = useState(null);
@@ -128,9 +128,9 @@ export default function Navbar() {
         {/* Logo */}
         <Link href="/">
           <img
-            src="/images/cooking-logo.webp"
+            src="/images/cooking-main-logo.webp"
             alt="The Cooking Academy"
-            className="w-[90px] lg:w-[159px] object-contain"
+            className="w-[90px] lg:w-[180px] object-contain"
           />
         </Link>
 
@@ -155,8 +155,8 @@ export default function Navbar() {
                   <Link
                     href={item.href}
                     className={`flex items-center gap-1 h-[35px] border-b-[3px] transition-all ${pathname === item.href
-                      ? "border-red-600 text-black"
-                      : "border-transparent hover:border-red-600"
+                      ? "border-[#6a1722] text-black"
+                      : "border-transparent hover:border-[#6a1722]"
                       }`}
                   >
                     {item.title}

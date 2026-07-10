@@ -6,7 +6,7 @@ const AcademicsPage = ({ background, heading, image, para, careerPara, bullet, p
     return (
         <>
             <section
-                className="relative w-full h-[215px] lg:h-[470px] bg-cover bg-center bg-no-repeat flex flex-col items-center justify-center border-red-600 border-b-4"
+                className="relative w-full h-[215px] lg:h-[470px] bg-cover bg-center bg-no-repeat flex flex-col items-center justify-center border-[#6a1722] border-b-4"
                 style={{
                     backgroundImage: `url(${background})`,
                 }}
@@ -20,7 +20,7 @@ const AcademicsPage = ({ background, heading, image, para, careerPara, bullet, p
                         {heading}
                     </h1>
 
-                    <div className="w-[100px] h-[2px] bg-[#FF0000] mx-auto mt-1 mb-4"></div>
+                    <div className="w-[100px] h-[2px] bg-[#6a1722] mx-auto mt-1 mb-4"></div>
 
                     {image && (
 
@@ -39,7 +39,7 @@ const AcademicsPage = ({ background, heading, image, para, careerPara, bullet, p
                         Career Objective
                     </h1>
 
-                    <div className="w-[100px] h-[2px] bg-[#FF0000] mx-auto mt-2 lg:mt-1 mb-2 lg:mb-4"></div>
+                    <div className="w-[100px] h-[2px] bg-[#6a1722] mx-auto mt-2 lg:mt-1 mb-2 lg:mb-4"></div>
 
                     <p className='text-[15px] lg:text-[18px] mt-4'>
                         {careerPara}
@@ -67,7 +67,7 @@ const AcademicsPage = ({ background, heading, image, para, careerPara, bullet, p
                         Programs
                     </h1>
 
-                    <div className="w-[80px] h-[2px] bg-[#FF0000] mx-auto mt-1"></div>
+                    <div className="w-[80px] h-[2px] bg-[#6a1722] mx-auto mt-1"></div>
 
                     <div className="grid lg:grid-cols-2 gap-8 mt-8 w-full">
                         {programs.map((item, index) => (

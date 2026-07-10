@@ -47,7 +47,7 @@ const page = () => {
         <>
 
             <section
-                className="relative w-full h-[215px] lg:h-[470px] bg-cover bg-center bg-no-repeat flex flex-col items-center justify-center border-red-600 border-b-4"
+                className="relative w-full h-[215px] lg:h-[470px] bg-cover bg-center bg-no-repeat flex flex-col items-center justify-center border-[#6a1722] border-b-4"
                 style={{
                     backgroundImage: "url('/images/admission-page-bg.webp')",
                 }}
@@ -91,7 +91,7 @@ const page = () => {
 
             <section id='how-to-apply' className="mt-[40px] px-4 lg:px-[62px]">
                 <div className="max-w-[1440px] mx-auto flex flex-col">
-                    <h2 className="text-[24px] lg:text-[36px] font-[700] text-[#CA2127] mb-2">
+                    <h2 className="text-[24px] lg:text-[36px] font-[700] text-[#6a1722] mb-2">
                         How To Apply
                     </h2>
 
@@ -117,7 +117,7 @@ const page = () => {
             <section className="mt-[40px] px-4 lg:px-[62px]">
 
                 <div className="max-w-[1440px] mx-auto flex flex-col">
-                    <h2 className="text-[24px] lg:text-[36px] font-[700] text-[#CA2127] mb-2">
+                    <h2 className="text-[24px] lg:text-[36px] font-[700] text-[#6a1722] mb-2">
                         Admission Policies
                     </h2>
 
@@ -131,7 +131,7 @@ const page = () => {
             <section className="mt-[40px] px-4 lg:px-[62px]">
 
                 <div className="max-w-[1440px] mx-auto flex flex-col">
-                    <h2 className="text-[24px] lg:text-[36px] font-[700]  text-[#CA2127] mb-2">
+                    <h2 className="text-[24px] lg:text-[36px] font-[700]  text-[#6a1722] mb-2">
                         Rules & Regulations
                     </h2>
 
@@ -161,7 +161,7 @@ const page = () => {
             <section className="mt-[40px] px-4 lg:px-[62px]">
 
                 <div className="max-w-[1440px] mx-auto flex flex-col gap-3">
-                    <h2 className="text-[24px] lg:text-[36px] font-[700]  text-[#CA2127] mb-2">
+                    <h2 className="text-[24px] lg:text-[36px] font-[700]  text-[#6a1722] mb-2">
                         Admission Fee
                     </h2>
 
@@ -187,7 +187,7 @@ const page = () => {
                         Admission Form
                     </h1>
 
-                    <div className="w-[80px] h-[2px] bg-[#FF0000] mx-auto mt-1 mb-12"></div>
+                    <div className="w-[80px] h-[2px] bg-[#6a1722] mx-auto mt-1 mb-12"></div>
 
                     <div className="rounded-3xl bg-white p-8 sm:p-12 shadow-sm lg:mx-[138px]">
                         <h2 className="text-center text-[22px] font-normal text-neutral-800 mb-10">
@@ -306,7 +306,7 @@ const page = () => {
                             <div className="flex justify-center pt-4">
                                 <button
                                     type="submit"
-                                    className="rounded-full bg-blue-500 px-[24px] py-[14px] text-white font-medium shadow-md hover:bg-blue-600 active:bg-blue-700 transition text-[16px]"
+                                    className="rounded-full bg-[#282733] px-[24px] py-[14px] text-white font-medium shadow-md hover:bg-white duration-500 hover:text-[#282733] cursor-pointer active:bg-blue-700 transition text-[16px]"
                                 >
                                     Send Application
                                 </button>
@@ -319,7 +319,7 @@ const page = () => {
             <section className="mt-[40px] px-4 lg:px-[62px]">
 
                 <div className="max-w-[1440px] mx-auto flex flex-col">
-                    <h2 className="text-[24px] lg:text-[36px] font-[700]  text-[#CA2127] mb-2">
+                    <h2 className="text-[24px] lg:text-[36px] font-[700]  text-[#6a1722] mb-2">
                         Fees & Scholarships
                     </h2>
 
@@ -333,7 +333,7 @@ const page = () => {
             <section className="mt-[40px] px-4 lg:px-[62px]">
 
                 <div className="max-w-[1440px] mx-auto flex flex-col">
-                    <h2 className="text-[24px] lg:text-[36px] font-[700]  text-[#CA2127] mb-2">
+                    <h2 className="text-[24px] lg:text-[36px] font-[700]  text-[#6a1722] mb-2">
                         Legacy (Alumni, Friends & Family, Hospitality)
                     </h2>
 
@@ -389,7 +389,7 @@ const page = () => {
             <section id='scholarships' className="mt-[40px] px-4 lg:px-[62px]">
 
                 <div className="max-w-[1440px] mx-auto flex flex-col">
-                    <h2 className="text-[24px] lg:text-[36px] font-[700]  text-[#CA2127] mb-2">
+                    <h2 className="text-[24px] lg:text-[36px] font-[700]  text-[#6a1722] mb-2">
                         Merit-Based Scholarships
                     </h2>
 
@@ -507,7 +507,7 @@ const page = () => {
                         </motion.p>
 
                         <motion.button
-                        onClick={() => router.push('/contact-us')}
+                            onClick={() => router.push('/contact-us')}
                             initial={{
                                 opacity: 0,
                                 scale: 0.3,

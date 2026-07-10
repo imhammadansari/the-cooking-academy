@@ -10,7 +10,7 @@ const page = () => {
     return (
         <>
             <section
-                className="relative w-full h-[225px] lg:h-[480px] bg-cover bg-center bg-no-repeat flex flex-col items-center justify-center border-red-600 border-b-4"
+                className="relative w-full h-[225px] lg:h-[480px] bg-cover bg-center bg-no-repeat flex flex-col items-center justify-center border-[#6a1722] border-b-4"
                 style={{
                     backgroundImage: "url('/images/projects-page-bg.webp')",
                 }}
@@ -60,7 +60,7 @@ const page = () => {
                         Diploma in Hospitality Management (Canada)
                     </h1>
 
-                    <div className="w-[80px] h-[2px] bg-[#FF0000] mx-auto mt-1 mb-6 lg:mb-8"></div>
+                    <div className="w-[80px] h-[2px] bg-[#6a1722] mx-auto mt-1 mb-6 lg:mb-8"></div>
 
                     <p className='text-[14px]'>This program prepares students for a wide range of employment opportunities within the thriving hospitality industry in Canada and around the world. It focuses on subjects like hospitality management, food & beverage operations, and facilities management and design, among other. </p>
 

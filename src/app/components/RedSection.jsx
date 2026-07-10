@@ -86,7 +86,7 @@ const RedSection = ({ heading, para, buttonText, link }) => {
                             delay: 0.5,
                         }}
                         viewport={{ once: true }}
-                        className="border border-white text-white rounded-full px-[35px] py-[15px] font-medium hover:bg-white hover:text-red-600 transition-colors cursor-pointer"
+                        className="border border-white text-white rounded-full px-[35px] py-[10px] font-medium hover:bg-white hover:text-[#6a1722] transition-colors cursor-pointer"
                     >
                         {buttonText}
                     </motion.button>

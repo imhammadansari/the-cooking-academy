@@ -7,7 +7,7 @@ const page = () => {
         <>
 
             <section
-                className="relative w-full h-[225px] lg:h-[480px] bg-cover bg-center bg-no-repeat flex flex-col items-center justify-center border-red-600 border-b-4"
+                className="relative w-full h-[225px] lg:h-[480px] bg-cover bg-center bg-no-repeat flex flex-col items-center justify-center border-[#6a1722] border-b-4"
                 style={{
                     backgroundImage: "url('/images/projects-page-bg.webp')",
                 }}
@@ -62,9 +62,9 @@ const page = () => {
                         Projects
                     </h1>
 
-                    <div className="w-[80px] h-[2px] bg-[#FF0000] mx-auto mt-1 mb-6 lg:mb-12"></div>
+                    <div className="w-[80px] h-[2px] bg-[#6a1722] mx-auto mt-1 mb-6 lg:mb-12"></div>
 
-                    <h1 className='text-[22px] lg:text-[30px] font-[700] text-[#CA2127]'>Culinary and Hospitality Excellency Forum (CHEF)</h1>
+                    <h1 className='text-[22px] lg:text-[30px] font-[700] text-[#6a1722]'>Culinary and Hospitality Excellency Forum (CHEF)</h1>
                 </div>
 
             </section>
@@ -152,7 +152,7 @@ const page = () => {
                 <div className='max-w-[1440px] mx-auto'>
 
                     <div className='w-full flex flex-col'>
-                        <h1 className='text-[22px] lg:text-[30px] font-[700] text-[#CA2127] mt-4 mb-8'>Youth Entrepreneurship Program (YEP)</h1>
+                        <h1 className='text-[22px] lg:text-[30px] font-[700] text-[#6a1722] mt-4 mb-8'>Youth Entrepreneurship Program (YEP)</h1>
 
                         <div className='w-full flex flex-col items-center'>
 
@@ -272,7 +272,7 @@ const page = () => {
 
                     <div className='w-full flex flex-col'>
 
-                        <h1 className='text-[22px] lg:text-[30px] font-[700] text-[#CA2127] my-4'>Knead Mobile Café</h1>
+                        <h1 className='text-[22px] lg:text-[30px] font-[700] text-[#6a1722] my-4'>Knead Mobile Café</h1>
 
                         <div className='w-full flex flex-col items-center'>
 
@@ -305,7 +305,7 @@ const page = () => {
 
                     <div className='w-full flex flex-col'>
 
-                        <h1 className='text-[22px] lg:text-[30px] text-[#CA2127] font-[700] mt-4'>Knead Bakers</h1>
+                        <h1 className='text-[22px] lg:text-[30px] text-[#6a1722] font-[700] mt-4'>Knead Bakers</h1>
 
                         <div className='w-full flex flex-col items-center'>
 
@@ -335,7 +335,7 @@ const page = () => {
 
                     <div className='w-full flex flex-col'>
 
-                        <h1 className='text-[22px] lg:text-[30px] text-[#CA2127] font-[700] mt-4'>Knead Cafe</h1>
+                        <h1 className='text-[22px] lg:text-[30px] text-[#6a1722] font-[700] mt-4'>Knead Cafe</h1>
 
                         <div className='w-full flex flex-col items-center'>
 

@@ -41,12 +41,12 @@ const page = () => {
             image: "/images/course-2.webp",
             link: "/knead-school-of-baking-pastry-arts"
         },
-        {
-            title: "School of Business Administration & Entrepreneurship",
-            image: "/images/course-4.webp",
-            link: "school-of-business-administration-entrepreneurship"
+        // {
+        //     title: "School of Business Administration & Entrepreneurship",
+        //     image: "/images/course-4.webp",
+        //     link: "school-of-business-administration-entrepreneurship"
 
-        },
+        // },
     ];
 
     const router = useRouter();
@@ -55,7 +55,7 @@ const page = () => {
     return (
         <>
             <section
-                className="relative w-full h-[215px] lg:h-[470px] bg-cover bg-center bg-no-repeat flex flex-col items-center justify-center border-red-600 border-b-4"
+                className="relative w-full h-[215px] lg:h-[470px] bg-cover bg-center bg-no-repeat flex flex-col items-center justify-center border-[#6a1722] border-b-4"
                 style={{
                     backgroundImage: "url('/images/academics-page-bg.webp')",
                 }}
@@ -132,7 +132,7 @@ const page = () => {
                             ease: [0.25, 0.1, 0.25, 1],
                         }}
                         viewport={{ once: true, amount: 0.5 }}
-                        className="w-[80px] h-[2px] bg-[#FF0000] mx-auto mt-1 mb-4"></motion.div>
+                        className="w-[80px] h-[2px] bg-[#6a1722] mx-auto mt-1 mb-4"></motion.div>
 
                     <motion.p
                         initial={{

@@ -131,7 +131,7 @@ const page = () => {
     return (
         <>
             <section
-                className="relative w-full h-[225px] lg:h-[480px] bg-cover bg-center bg-no-repeat flex flex-col items-center justify-center border-red-600 border-b-4"
+                className="relative w-full h-[225px] lg:h-[480px] bg-cover bg-center bg-no-repeat flex flex-col items-center justify-center border-[#6a1722] border-b-4"
                 style={{
                     backgroundImage: "url('/images/students-page-bg.webp')",
                 }}
@@ -194,7 +194,7 @@ const page = () => {
                         initial="hidden"
                         whileInView="visible"
                         viewport={{ once: true }}
-                        className="w-[80px] h-[2px] bg-[#FF0000] mx-auto mt-1 mb-6 lg:mb-12"
+                        className="w-[80px] h-[2px] bg-[#6a1722] mx-auto mt-1 mb-6 lg:mb-12"
                     />
 
                     <div className='flex flex-col lg:flex-row gap-[20px] lg:gap-[50px] w-full'>
@@ -221,7 +221,7 @@ const page = () => {
                         >
 
                             <div className='flex flex-col gap-2 lg:gap-1'>
-                                <h1 className='text-[#CA2127] text-[24px] lg:text-[36px] font-[700] '>
+                                <h1 className='text-[#6a1722] text-[24px] lg:text-[36px] font-[700] '>
                                     Recourses & Facilities
                                 </h1>
 
@@ -233,7 +233,7 @@ const page = () => {
                             </div>
 
                             <div className='flex flex-col gap-1'>
-                                <h1 className='text-[#CA2127] text-[24px] lg:text-[36px] font-[700]'>
+                                <h1 className='text-[#6a1722] text-[24px] lg:text-[36px] font-[700]'>
                                     Student Activities
                                 </h1>
 
@@ -281,7 +281,7 @@ const page = () => {
                         initial="hidden"
                         whileInView="visible"
                         viewport={{ once: true }}
-                        className="w-[90px] h-[2px] bg-red-600 mx-auto mt-4 mb-4"
+                        className="w-[90px] h-[2px] bg-[#6a1722] mx-auto mt-4 mb-4"
                     />
 
                     <motion.p
@@ -388,17 +388,17 @@ const page = () => {
                         className="relative w-[353px] h-[266px] rounded-[22px] overflow-hidden shadow-2xl shrink-0"
                     >
                         <Image
-                            src="/images/video-thumbnail.webp"
+                            src="/images/alumni.webp"
                             fill
                             alt=""
                             className="object-cover"
                         />
 
-                        <button className="absolute inset-0 flex items-center justify-center">
+                        {/* <button className="absolute inset-0 flex items-center justify-center">
                             <div className="w-[92px] h-[92px] rounded-full border-[3px] border-white bg-white/10 backdrop-blur-sm flex items-center justify-center">
                                 <FaPlay className="text-white ml-[6px]" size={32} />
                             </div>
-                        </button>
+                        </button> */}
                     </motion.div>
 
                     {/* Right Content */}
@@ -420,7 +420,7 @@ const page = () => {
                             advocate of the The Cooking Academy experience.
                         </p>
 
-                        <button className="mt-6 py-[15px] px-[35px] rounded-full border border-white text-white text-[18px] hover:bg-white hover:text-black transition">
+                        <button className="mt-6 cursor-pointer py-[10px] px-[35px] rounded-full border border-white text-white text-[18px] hover:bg-[#282733] hover:text-white duration-500 transition">
                             Learn More
                         </button>
                     </motion.div>

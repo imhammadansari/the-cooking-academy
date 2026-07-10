@@ -90,7 +90,7 @@ const OurGallery = () => {
                             delay: 0.2,
                             ease: "easeOut",
                         }}
-                        className="w-[120px] h-[2px] bg-[#ff0000] mx-auto mt-2 mb-8 lg:mb-16"
+                        className="w-[120px] h-[2px] bg-[#6a1722] mx-auto mt-2 mb-8 lg:mb-16"
                     />
 
                     {/* Slider */}

@@ -25,21 +25,21 @@ export default function Home() {
       image: "/images/course-1.webp",
       link: "/signature-school-of-hospitality-management"
     },
-    {
-      title: "School of Baking and Patisserie Arts",
-      image: "/images/course-2.webp",
-      link: "knead-school-of-baking-pastry-arts"
-    },
+    // {
+    //   title: "School of Baking and Patisserie Arts",
+    //   image: "/images/course-2.webp",
+    //   link: "knead-school-of-baking-pastry-arts"
+    // },
     {
       title: "School of Culinary Arts Management",
       image: "/images/course-3.webp",
       link: "aroma-school-of-culinary-arts"
     },
-    {
-      title: "School of Business Administration & Entrepreneurship",
-      image: "/images/course-4.webp",
-      link: "school-of-business-administration-entrepreneurship"
-    },
+    // {
+    //   title: "School of Business Administration & Entrepreneurship",
+    //   image: "/images/course-4.webp",
+    //   link: "school-of-business-administration-entrepreneurship"
+    // },
   ];
 
   const news = [
@@ -299,11 +299,11 @@ export default function Home() {
                     viewport={{ once: true, amount: 0.5 }}
                     className="flex flex-col lg:flex-row gap-4"
                   >
-                    <button onClick={() => router.push('/admissions')} className="bg-[#328AF7] px-[36px] py-[12px] text-white rounded-full cursor-pointer duration-500 hover:bg-white hover:text-[#328AF7]">
+                    <button onClick={() => router.push('/admissions')} className="bg-[#282733] px-[36px] py-[12px] text-white rounded-full cursor-pointer duration-500 hover:bg-white hover:text-[#282733]">
                       Apply Now
                     </button>
 
-                    <button onClick={() => router.push('/academics')} className="border-2 border-white rounded-full px-[36px] py-[12px] text-white cursor-pointer hover:bg-[#328AF7] hover:text-white duration-500">
+                    <button onClick={() => router.push('/academics')} className="border-2 border-white rounded-full px-[36px] py-[12px] text-white cursor-pointer hover:bg-[#282733] hover:text-white duration-500">
                       Learn More
                     </button>
                   </motion.div>
@@ -356,7 +356,7 @@ export default function Home() {
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true }}
-            className="w-[92px] h-[2px] bg-[#FF0000] mx-auto mt-3 mb-12"
+            className="w-[92px] h-[2px] bg-[#6a1722] mx-auto mt-3 mb-12"
           />
 
           {/* Cards */}
@@ -422,8 +422,8 @@ export default function Home() {
       border border-white border-[1px]
       text-white
       text-[15px]
-      hover:bg-blue-500 cursor-pointer
-      hover:border-blue-500
+      hover:bg-[#282733] cursor-pointer
+      hover:border-[#282733]
 
       opacity-0
       translate-y-10
@@ -463,7 +463,7 @@ export default function Home() {
             viewport={{ once: true, amount: 0.5 }}
             className="w-full mt-13 mb-8 flex items-center justify-center"
           >
-            <button onClick={() => router.push('/academics')} className="hover:bg-white hover:text-[#328af6] hover:border duration-400 hover:border-[#328af6] bg-[#328af6] py-[15px] px-[40px] rounded-full text-white cursor-pointer">
+            <button onClick={() => router.push('/academics')} className="hover:bg-white hover:text-[#282733] hover:border duration-400 hover:border-[#282733] bg-[#282733] py-[15px] px-[40px] rounded-full text-white cursor-pointer">
               View All Courses
             </button>
           </motion.div>
@@ -495,17 +495,17 @@ export default function Home() {
             className="relative w-[353px] h-[266px] rounded-[22px] overflow-hidden shadow-2xl shrink-0"
           >
             <Image
-              src="/images/video-thumbnail.webp"
+              src="/images/why-choose.webp"
               fill
               alt=""
               className="object-cover"
             />
-
+            {/* 
             <button className="absolute inset-0 flex items-center justify-center">
               <div className="w-[92px] h-[92px] rounded-full border-[3px] border-white bg-white/10 backdrop-blur-sm flex items-center justify-center">
                 <FaPlay className="text-white ml-[6px]" size={32} />
               </div>
-            </button>
+            </button> */}
           </motion.div>
 
           {/* Right Content */}
@@ -531,7 +531,7 @@ export default function Home() {
               With over 4500+Alumni, The Cooking Academy is one the leading Hospitality Institutes of Pakistan delivering professional culinary arts, baking & pastry arts, hotel/hospitality management qualifications. Trusted by the most influential hotel & restaurants, The Cooking Academy focuses on hand-on practical training by the industry's expert chefs and instructors.
             </p>
 
-            <button onClick={() => router.push('/academics')} className="mt-6 cursor-pointer py-[15px] px-[35px] rounded-full border border-white text-white text-[18px]  hover:bg-white hover:text-black transition">
+            <button onClick={() => router.push('/academics')} className="mt-6 cursor-pointer py-[10px] px-[35px] rounded-full border-[1.5px] hover:border-none border-white text-white text-[18px] hover:bg-[#282733] hover:text-white transition duration-500">
               Learn More
             </button>
 
@@ -555,7 +555,7 @@ export default function Home() {
               About The Cooking Academy
             </h2>
 
-            <div className="w-[90px] h-[2px] bg-[#FF0000] mt-2 mb-10"></div>
+            <div className="w-[90px] h-[2px] bg-[#6a1722] mt-2 mb-10"></div>
 
             <div className="grid min-[425px]:grid-cols-2 gap-[24px]">
 
@@ -593,7 +593,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section
+      {/* <section
         className="py-16 overflow-hidden bg-center bg-repeat px-6 lg:px-[62px]"
         style={{
           backgroundImage: "url('/images/courses-bg.webp')",
@@ -623,9 +623,7 @@ export default function Home() {
             News & Events
           </motion.h2>
 
-          <div className="w-[70px] h-[2px] bg-[#ff0000] mx-auto mt-2 mb-8"></div>
-
-          {/* Cards */}
+          <div className="w-[70px] h-[2px] bg-[#6a1722] mx-auto mt-2 mb-8"></div>
 
           <div className="flex flex-col lg:flex-row justify-center gap-5 lg:px-[20px]">
 
@@ -661,11 +659,9 @@ export default function Home() {
 
           </div>
 
-          {/* Button */}
 
           <div className="flex justify-center">
 
-            {/* Left Decoration */}
             <img
               src="/images/decor_1.webp"
               alt=""
@@ -685,7 +681,6 @@ export default function Home() {
               </motion.button>
             </div>
 
-            {/* Right Decoration */}
             <img
               src="/images/decor-_2.webp"
               alt=""
@@ -697,9 +692,9 @@ export default function Home() {
 
 
         </div>
-      </section>
+      </section> */}
 
-      <OurGallery />
+      {/* <OurGallery /> */}
 
       <section
         className="relative bg-center bg-cover bg-no-repeat overflow-hidden py-[50px] lg:py-[80px] px-6 lg:px-[100px]"
@@ -761,7 +756,7 @@ export default function Home() {
             </motion.p>
 
             <motion.button
-            onClick={() => router.push('/contact-us')}
+              onClick={() => router.push('/contact-us')}
               initial={{
                 opacity: 0,
                 scale: 0.3,
@@ -777,7 +772,7 @@ export default function Home() {
                 ease: "easeOut",
               }}
               viewport={{ once: true, amount: 0.5 }}
-              className="mt-6 py-[15px] px-[35px] rounded-full border border-white text-white text-[18px] hover:bg-white hover:text-black transition cursor-pointer"
+              className="mt-6 py-[10px] px-[35px] rounded-full border border-white text-white text-[18px] hover:bg-[#282733] duration-500 hover:text-white transition cursor-pointer"
             >
               Contact Us
             </motion.button>
@@ -818,7 +813,7 @@ export default function Home() {
             whileInView={{ opacity: 1, scaleX: 1 }}
             transition={{ duration: 0.7, delay: 0.2 }}
             viewport={{ once: true }}
-            className="w-[120px] h-[2px] bg-[#ff0000] mx-auto mt-4 mb-8"
+            className="w-[120px] h-[2px] bg-[#6a1722] mx-auto mt-4 mb-8"
           />
 
           <motion.div
@@ -902,13 +897,14 @@ export default function Home() {
     w-[205px]
     h-[56px]
     rounded-full
-    bg-[#2F80ED]
+    bg-[#282733]
     text-white
     text-[16px]
     font-[500]
     cursor-pointer
     shadow-[0_5px_12px_rgba(0,0,0,.25)]
-    hover:bg-[#1f6fd8]
+    hover:bg-white
+    hover:text-[#282733]
     duration-300
   "
             >
@@ -963,7 +959,7 @@ export default function Home() {
             Students Have to Say
           </motion.h2>
 
-          <div className="w-[90px] h-[2px] bg-red-600 mx-auto mt-4 mb-16"></div>
+          <div className="w-[90px] h-[2px] bg-[#6a1722] mx-auto mt-4 mb-16"></div>
 
           <Swiper
             className="py-8"

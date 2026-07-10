@@ -39,7 +39,7 @@ const page = () => {
     return (
         <>
             <section
-                className="relative w-full h-[225px] lg:h-[480px] bg-cover bg-center bg-no-repeat flex flex-col items-center justify-center border-red-600 border-b-4"
+                className="relative w-full h-[225px] lg:h-[480px] bg-cover bg-center bg-no-repeat flex flex-col items-center justify-center border-[#6a1722] border-b-4"
                 style={{
                     backgroundImage: "url('/images/news-events-page-bg.webp')",
                 }}
@@ -126,7 +126,7 @@ const page = () => {
                             ease: "easeOut",
                         }}
                         viewport={{ once: true }}
-                        className="w-[70px] h-[2px] bg-[#ff0000] mx-auto mt-3 mb-8"></motion.div>
+                        className="w-[70px] h-[2px] bg-[#6a1722] mx-auto mt-3 mb-8"></motion.div>
 
                     {/* Cards */}
 

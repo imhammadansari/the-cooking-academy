@@ -11,7 +11,7 @@ const page = () => {
         <>
 
             <section
-                className="relative w-full h-[225px] lg:h-[480px] bg-cover bg-center bg-no-repeat flex flex-col items-center justify-center border-red-600 border-b-4"
+                className="relative w-full h-[225px] lg:h-[480px] bg-cover bg-center bg-no-repeat flex flex-col items-center justify-center border-[#6a1722] border-b-4"
                 style={{
                     backgroundImage: "url('/images/admission-page-bg.webp')",
                 }}
@@ -78,10 +78,10 @@ const page = () => {
                                     <MdEmail className="text-[#ff1f1f] text-[20px] mt-[2px] flex-shrink-0" />
 
                                     <a
-                                        href="mailto:info@skillsvalley.pk"
+                                        href="mailto:info@thecookingacademy.com"
                                         className="text-[16px] font-medium text-black hover:text-[#1f4f9f] transition-colors"
                                     >
-                                        info@skillsvalley.pk
+                                        info@thecookingacademy.com
                                     </a>
                                 </div>
 
@@ -90,10 +90,10 @@ const page = () => {
                                     <MdPhone className="text-[#ff1f1f] text-[20px] mt-[2px] flex-shrink-0" />
 
                                     <a
-                                        href="tel:02136630711"
+                                        href="tel:+923357729999"
                                         className="text-[16px] font-medium text-black hover:text-[#1f4f9f] transition-colors"
                                     >
-                                        021-36630711
+                                        03357729999
                                     </a>
                                 </div>
 
@@ -101,11 +101,16 @@ const page = () => {
                                 <div className="flex items-start gap-3">
                                     <MdLocationOn className="text-[#ff1f1f] text-[20px] mt-[2px] flex-shrink-0" />
 
-                                    <p className="text-[16px] leading-[1.5] text-[#1d4f91] font-medium">
-                                        C-14, Block J, North Nazimabad, Near Sakhi Hassan,
+                                    <a
+                                        href="https://maps.app.goo.gl/g4ukkBSkFD1myBqf6"
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        className="text-[16px] leading-[1.5] text-[#1d4f91] font-medium hover:text-[#ff1f1f] transition-colors"
+                                    >
+                                        GIEC Study Abroad, Gulshan-e-Iqbal Block 6
                                         <br />
-                                        Karachi
-                                    </p>
+                                        Karachi, Pakistan
+                                    </a>
                                 </div>
                             </div>
 
@@ -171,7 +176,7 @@ const page = () => {
                                 <div className="flex justify-center pt-2">
                                     <button
                                         type="submit"
-                                        className="px-8 lg:px-16 py-4 rounded-full bg-[#3B82F6] text-white text-[14px] font-medium shadow-[0_6px_12px_rgba(0,0,0,0.25)] transition hover:bg-[#2f73df] cursor-pointer"
+                                        className="px-8 lg:px-16 py-4 rounded-full bg-[#282733] text-white text-[14px] font-medium shadow-[0_6px_12px_rgba(0,0,0,0.25)] transition hover:bg-[#282733] cursor-pointer"
                                     >
                                         Submit
                                     </button>

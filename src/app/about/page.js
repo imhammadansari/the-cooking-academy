@@ -180,7 +180,7 @@ const page = () => {
     return (
         <>
             <section
-                className="relative w-full h-[215px] lg:h-[470px] bg-cover bg-center bg-no-repeat flex flex-col items-center justify-center border-red-600 border-b-4"
+                className="relative w-full h-[215px] lg:h-[470px] bg-cover bg-center bg-no-repeat flex flex-col items-center justify-center border-[#6a1722] border-b-4"
                 style={{
                     backgroundImage: "url('/images/about-page-bg.webp')",
                 }}
@@ -257,7 +257,7 @@ const page = () => {
                             ease: [0.25, 0.1, 0.25, 1],
                         }}
                         viewport={{ once: true, amount: 0.5 }}
-                        className="w-[80px] h-[2px] bg-[#FF0000] mx-auto mt-1 mb-6 lg:mb-12"></motion.div>
+                        className="w-[80px] h-[2px] bg-[#6a1722] mx-auto mt-1 mb-6 lg:mb-12"></motion.div>
 
                     <motion.p
                         initial={{
@@ -293,7 +293,7 @@ const page = () => {
 
                     <div className='flex justify-between gap-4 items-center w-full'>
                         <div className='flex-1 bg-black h-[1px]'></div>
-                        <img src='/images/cooking-logo.webp' className='w-[120px] lg:w-[212px]' />
+                        <img src='/images/cooking-main-logo.webp' className='w-[120px] lg:w-[240px]' />
                         <div className='flex-1 bg-black h-[1px]'></div>
 
                     </div>
@@ -333,7 +333,7 @@ const page = () => {
                                 ease: [0.25, 0.1, 0.25, 1],
                             }}
                             viewport={{ once: true, amount: 0.5 }}
-                            className="w-[80px] h-[2px] bg-[#FF0000] mx-auto mt-[1px] lg:mt-[2px] mb-6"></motion.div>
+                            className="w-[80px] h-[2px] bg-[#6a1722] mx-auto mt-[1px] lg:mt-[2px] mb-6"></motion.div>
 
                         <motion.p
                             initial={{
@@ -390,7 +390,7 @@ const page = () => {
                                 ease: [0.25, 0.1, 0.25, 1],
                             }}
                             viewport={{ once: true, amount: 0.5 }}
-                            className="w-[80px] h-[2px] bg-[#FF0000] mx-auto mt-[1px] lg:mt-[2px] mb-6"></motion.div>
+                            className="w-[80px] h-[2px] bg-[#6a1722] mx-auto mt-[1px] lg:mt-[2px] mb-6"></motion.div>
 
                         <motion.p
                             initial={{
@@ -451,7 +451,7 @@ const page = () => {
                             ease: [0.25, 0.1, 0.25, 1],
                         }}
                         viewport={{ once: true, amount: 0.5 }}
-                        className="w-[80px] h-[2px] bg-[#FF0000] mx-auto mt-[2px] mb-6"></motion.div>
+                        className="w-[80px] h-[2px] bg-[#6a1722] mx-auto mt-[2px] mb-6"></motion.div>
 
                     <div className='grid grid-cols-2 lg:grid-cols-5 mt-[30px] gap-y-10 gap-x-6 lg:gap-x-0'>
 
@@ -482,7 +482,7 @@ const page = () => {
 
                                     <div className="flex flex-col gap-[1px]">
                                         <h1 className="font-semibold text-[18px]">{item.name}</h1>
-                                        <p className="text-[14px]">{item.designation}</p>
+                                        <p className="text-[14px] w-[85%]">{item.designation}</p>
                                     </div>
                                 </motion.div>
                             )
@@ -530,7 +530,7 @@ const page = () => {
                             ease: [0.25, 0.1, 0.25, 1],
                         }}
                         viewport={{ once: true, amount: 0.5 }}
-                        className="w-[90px] h-[2px] bg-[#ff2020] mx-auto mt-2"></motion.div>
+                        className="w-[90px] h-[2px] bg-[#6a1722] mx-auto mt-2"></motion.div>
 
                     <motion.p
                         initial={{
@@ -593,7 +593,7 @@ const page = () => {
 
                                 <div className="px-[24px] py-5 lg:py-8">
 
-                                    <h3 className="text-[#d92323] text-[18px] font-[700] uppercase">
+                                    <h3 className="text-[#6a1722] text-[18px] font-[700] uppercase">
                                         {item.title}
                                     </h3>
 
@@ -666,7 +666,7 @@ const page = () => {
                                 ease: [0.25, 0.1, 0.25, 1],
                             }}
                             viewport={{ once: true, amount: 0.5 }}
-                            className="w-[120px] h-[2px] bg-[#ff0000] my-3"></motion.div>
+                            className="w-[120px] h-[2px] bg-[#6a1722] my-3"></motion.div>
 
                         <motion.p
                             initial={{
@@ -809,7 +809,6 @@ const page = () => {
                             }}
                             viewport={{ once: true, amount: 0.5 }}
                             className="mt-3 lg:mt-[10px] text-white text-[16px] leading-[1.6] font-normal lg:w-[666px] text-center">
-                            Apply now at hr@skillsvalley.pk or fill out the form below.
                         </motion.p>
 
                         <motion.button
@@ -828,7 +827,7 @@ const page = () => {
                                 ease: "easeOut",
                             }}
                             viewport={{ once: true, amount: 0.5 }}
-                            className="mt-3 lg:mt-6 py-[15px] px-[35px] rounded-full border border-white text-white text-[18px]  hover:bg-white hover:text-black transition">
+                            className="mt-3 lg:mt-6 py-[10px] cursor-pointer px-[35px] rounded-full border border-white text-white text-[18px]  hover:bg-[#282733] hover:text-white duration-500 transition">
                             Apply Now
                         </motion.button>
 
@@ -908,7 +907,7 @@ const page = () => {
                                     ease: [0.25, 0.1, 0.25, 1],
                                 }}
                                 viewport={{ once: true, amount: 0.5 }}
-                                className="text-[#cf2227] text-[22px] lg:text-[36px] font-[700] leading-[1.15]">
+                                className="text-[#6a1722] text-[22px] lg:text-[36px] font-[700] leading-[1.15]">
                                 Together we can, Together we grow!
                             </motion.h3>
 
@@ -969,7 +968,7 @@ const page = () => {
                                     ease: "easeOut",
                                 }}
                                 viewport={{ once: true, amount: 0.5 }}
-                                className="w-[170px] mt-6 rounded-full border-2 border-[#303030] text-[18px] cursor-pointer font-medium hover:bg-[#0D5CC8] hover:border-[#0D5CC8] hover:text-white transition duration-300 py-[12px] px-[35px]">
+                                className="w-[170px] mt-6 rounded-full border-2 border-[#303030] text-[18px] cursor-pointer font-medium hover:bg-[#282733] hover:border-[#282733] hover:text-white transition duration-300 py-[10px] px-[35px]">
                                 Contact Us
                             </motion.button>
 

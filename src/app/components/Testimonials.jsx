@@ -73,7 +73,7 @@ const Testimonials = ({ images, heading, para, background, leftImage, rightImage
                         {heading}
                     </h2>
 
-                    <div className="w-[90px] h-[2px] bg-red-600 mx-auto mt-2 mb-6"></div>
+                    <div className="w-[90px] h-[2px] bg-[#6a1722] mx-auto mt-2 mb-6"></div>
 
                     {para && (
                         <p className='w-[1110px] text-[18px] text-center mb-10'>{para}</p>

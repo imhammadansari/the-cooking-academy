@@ -16,23 +16,15 @@ import {
 
 export default function Footer() {
 
-    const campuses = [
+    const programs = [
         {
-            name: "The Cooking Academy North Campus (Main)",
-            link: "https://example.com/north-campus",
+            name: "Signature School of Hospitality Management",
+            link: "/signature-school-of-hospitality-management",
         },
         {
-            name: "The Cooking Academy Rehnuma Campus",
-            link: "https://example.com/rehnuma-campus",
-        },
-        {
-            name: "The Cooking Academy Abbottabad Campus",
-            link: "https://example.com/abbottabad-campus",
-        },
-        {
-            name: "The Cooking Academy Manshera Campus",
-            link: "https://example.com/manshera-campus",
-        },
+            name: "Aroma School of Culinary Arts",
+            link: "/aroma-school-of-culinary-arts",
+        }
     ];
 
     return (
@@ -104,9 +96,9 @@ export default function Footer() {
                         <div className="flex flex-col items-center lg:items-start">
 
                             <img
-                                src="/images/cooking-logo.webp"
+                                src="/images/cooking-main-logo.webp"
                                 alt=""
-                                className="mb-2 w-[190px]"
+                                className="mb-2 w-[180px]"
                             />
 
                             <p className="text-[14px] leading-[1.7] text-[#404040] mt-6">
@@ -120,13 +112,13 @@ export default function Footer() {
 
                             <div className="mt-10 space-y-6">
 
-                                <div className="flex items-center gap-2">
+                                <div className="flex items-center gap-4">
 
                                     <FaEnvelope className="text-[#ff2222] text-[16px]" />
 
-                                    <span className="text-[16px]">
-                                        info@skillsvalley.pk
-                                    </span>
+                                    <a href="mailto:info@thecookingacademy.com" className="text-[16px]">
+                                        info@thecookingacademy.com
+                                    </a>
 
                                 </div>
 
@@ -134,9 +126,9 @@ export default function Footer() {
 
                                     <FaPhoneAlt className="text-[#ff2222] text-[16px]" />
 
-                                    <span className="text-[16px]">
-                                        (021) 36630711-22
-                                    </span>
+                                    <a href="03357729999" className="text-[16px]">
+                                        03357729999
+                                    </a>
 
                                 </div>
 
@@ -146,14 +138,14 @@ export default function Footer() {
 
                         {/* Campuses */}
 
-                        <div id="campuses" className="flex flex-col items-center lg:items-start">
+                        <div id="programs" className="flex flex-col items-center lg:items-start">
 
                             <h3 className="text-[22px] font-semibold mb-3">
-                                Campuses
+                                Programs
                             </h3>
 
                             <div className="space-y-2">
-                                {campuses.map((campus) => (
+                                {programs.map((campus) => (
                                     <Link
                                         key={campus.name}
                                         href={campus.link}
@@ -161,7 +153,7 @@ export default function Footer() {
                                         rel="noopener noreferrer"
                                         className="flex gap-2 hover:text-[#ff2222] transition-colors"
                                     >
-                                        <FaMapMarkerAlt className="text-[#ff2222] mt-1 text-[14px]" />
+                                        {/* <FaMapMarkerAlt className="text-[#ff2222] mt-1 text-[14px]" /> */}
 
                                         <span className="text-[14px] leading-[1.6] font-[600]">
                                             {campus.name}
@@ -206,7 +198,7 @@ export default function Footer() {
 
                             <ul className="space-y-2 text-[16px] flex flex-col">
 
-                                <Link href={'/news-and-events'}>News And Events</Link>
+                                {/* <Link href={'/news-and-events'}>News And Events</Link> */}
 
                                 <Link href={'/projects'}>Projects</Link>
 
@@ -243,7 +235,7 @@ export default function Footer() {
                                 },
                                 {
                                     icon: <FaYoutube />,
-                                    color: "#ff0000",
+                                    color: "#6a1722",
                                 },
                                 {
                                     icon: <FaLinkedinIn />,
